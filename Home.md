@@ -46,15 +46,15 @@ http://files.ubuntu-manual.org/manuals/getting-started-with-ubuntu/14.04e2/en_US
 
 # 4. Tutorial
 
-* Section 1: Installation of relevant dependencies/packages
+* [Section 1: Installation of relevant dependencies/packages](https://github.com/SMARTlab-Purdue/ros-tutorial-gazebo-simulation/wiki/Sec.-1:-Installation-of-dependencies)
 
-* Section 2: Driving Husky robot in Gazebo simulation
+* [Section 2: Driving Husky robot in Gazebo simulation](https://github.com/SMARTlab-Purdue/ros-tutorial-gazebo-simulation/wiki/Sec.-2:-Driving-the-Husky-robot-in-Gazebo)
 
-* Section 3: Creating a custom robot and a custom sensor
+* [Section 3: Creating a custom robot and a custom sensor](https://github.com/SMARTlab-Purdue/ros-tutorial-gazebo-simulation/wiki/Sec.-3:-Creating-a-custom-robot-and-sensor-model)
 
-* Section 4: Creating a light sensor plugin in Gazebo
+* [Section 4: Creating a light sensor plugin in Gazebo](https://github.com/SMARTlab-Purdue/ros-tutorial-gazebo-simulation/wiki/Sec.-4:-Creating-a-light-sensor-plugin)
 
 # Summary
 In this tutorial, we presented an introduction to using Gazebo simulation for robot navigation and control. Also, we saw how to create a custom robot with a custom sensor and able to publish the sensor outputs on ROS topics. 
 
-The tutorials are summarized and adapted from the sources mentioned in Section 2. We hope, this tutorial will be helpful to anyone starting out with Gazebo and ROS.
+The tutorials are summarized and adapted from the sources mentioned in Section 2. We hope this tutorial will be helpful to anyone starting out with Gazebo and ROS.
