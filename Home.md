@@ -1,7 +1,7 @@
 # ROS Tutorial on Robot Simulation in Gazebo
 ROS tutorial by Purdue SMART lab: Husky mobile robot navigation and creating custom robots with sensor plugins in Gazebo simulation.
 
-# 1. Objectives
+# Objectives
 [Gazebo](http://gazebosim.org/) is a powerful robotic simulator that allows us to customize robot models to fit your research. Gazebo offers physics simulation at a much higher degree of fidelity, a suite of sensors, and interfaces. 
 
 This tutorial serves as an introduction to driving and controlling robots (e.g. Husky robot) on Gazebo (Section 2), building custom robots with custom sensors from scratch and publishing sensor readings on ROS topic (Sections 3 and 4) and provides instructions required for Gazebo and ROS installation (Section 1).
@@ -17,7 +17,7 @@ Please watch the videos below to get an idea of what you can expect to achieve f
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/Hqur3fG99Ug/0.jpg)](https://www.youtube.com/watch?v=Hqur3fG99Ug)
 
 
-# 2. Credits
+# Credits
 This tutorial is prepared by Sangjun Lee (lee1424@purdue.edu) and Tamzidul Mina (tmina@purdue.edu).
 
 The git repository is maintained by Ramviyas Parasuraman (ramviyas@purdue.edu).
@@ -34,7 +34,7 @@ We acknowledge the following sources that were used to prepare this tutorial:
 
 - http://www.theconstructsim.com/create-a-ros-sensor-plugin-for-gazebo/
 
-# 3. Prerequisites
+# Prerequisites
 
 Fundamental background of using Linux-based OS and ROS will be required to fully understand the following tutorial. For more information, please visit:
 
@@ -44,7 +44,7 @@ and
 
 http://files.ubuntu-manual.org/manuals/getting-started-with-ubuntu/14.04e2/en_US/screen/Getting%20Started%20with%20Ubuntu%2014.04%20-%20Second%20edition.pdf
 
-# 4. Tutorial
+# Tutorial
 
 * [Section 1: Installation of relevant dependencies/packages](https://github.com/SMARTlab-Purdue/ros-tutorial-gazebo-simulation/wiki/Sec.-1:-Installation-of-dependencies)
 
