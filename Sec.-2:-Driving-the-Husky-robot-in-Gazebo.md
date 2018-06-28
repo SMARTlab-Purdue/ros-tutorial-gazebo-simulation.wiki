@@ -156,7 +156,7 @@ In this tutorial, we will design a simple controller that receives the desired d
 
 Go to the gazebo_tutorial ROS package in this repository and download _nre_simhuskycontrol.py_ to your device. 
 
-https://github.rcac.purdue.edu/ByungcheolMinGroup/ROS-tutorials/blob/master/src-gazebosim/nre_simhuskycontrol.py
+https://github.com/SMARTlab-Purdue/ros-tutorial-gazebo-simulation/blob/master/gazebo-tutorial/scripts/nre_simhuskycontrol.py
 
 This controller allows you to adjust controller parameters, proportional gains, and goals. By tuning those variables, you will be able to see better control performance. The controller works in the following algorithm.
  
